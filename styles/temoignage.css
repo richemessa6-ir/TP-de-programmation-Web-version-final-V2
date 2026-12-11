@@ -1,0 +1,586 @@
+@font-face {
+    font-family: ubuntu;
+    src: url(police/Ubuntu-Light.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: ubuntu;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #182744;
+    
+}
+
+:root{
+    --bleu-fonce: #003E80;
+    --bleu-vert-fonce: #019B98;
+    --bleu-fonce-leger: #0158B4;
+}
+
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 50px;
+    background-color:#FFFAFA ;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    box-shadow: 0px 3px 20px 5px #101742;
+   
+}
+.parti-logo img{
+    height: 40px;
+}
+
+
+
+
+nav a{
+    color: var(--bleu-fonce);
+    padding-right: 15px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: var(--bleu-vert-fonce);
+}
+
+
+
+
+/*coloration des icones*/
+.fa-solid{
+    color: var(--bleu-vert-fonce);
+}
+
+.btn-urgence a{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: var(--bleu-fonce);
+    color: #FFFFFF;
+}
+
+.btn-urgence a:hover{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 3px 10px;
+    background-color: rgb(192, 17, 17);
+    color: #FFFFFF;
+    font-weight: bolder;
+}
+
+/* 2. BARRE DU HAUT */
+
+.discipline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-image: url(https://i.pinimg.com/1200x/5b/7c/cb/5b7ccb71ab4dee7f4e48b034835a8608.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: relative;
+    
+}
+
+.logo-img {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* 3. BANNIERE */
+.banniere {
+    display: flex;
+    flex-direction: column;
+    height: 40vh;
+    justify-content: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url(/images/hopital.jpeg);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 2px 50px;
+}
+
+.vea {
+    text-align: center;
+    
+    font-size: 70px;
+    letter-spacing: 1px;
+    color: #5fd6d0;
+    padding-bottom: 2px;
+}
+
+.banniere{
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
+
+/*   4. INTRODUCTION*/
+
+.intro-patients {
+    max-width: 720px;
+    margin: 65px auto 30px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.sous-titre-patients {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #009999;
+    margin-bottom: 8px;
+}
+
+.titre-patients {
+    font-size: 36px;
+    font-weight: 700;
+    color: #12254c;
+    margin-bottom: 14px;
+}
+
+.texte-patients {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #6c757d;
+}
+
+/* 5. BOUTONS DES CATEGORIES */
+
+.onglets-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 35px auto 45px;
+}
+
+.btn-onglet {
+    padding: 13px 30px;
+    font-size: 14.5px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #12254c;
+    border: 2px solid #12254c;
+    transition: all 0.25s ease;
+}
+
+.btn-onglet.actif {
+    background-color: #12254c;
+    color: #ffffff;
+    border-color: #12254c;
+    box-shadow: 0 8px 20px rgba(18, 37, 76, 0.22);
+}
+
+.btn-onglet:hover {
+    background-color: #12254c;
+    color: #ffffff;
+}
+
+/* 6. CONTENU DES ONGLETS */
+
+.onglet-contenu {
+    display: none;
+    padding: 0 8% 55px;
+}
+
+.onglet-contenu.actif {
+    display: block;
+}
+
+.titre-section {
+    text-align: center;
+    color: #216487;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+
+/* 7. GRILLE DES CARTES */
+
+.cartes {
+    display: grid;
+
+    /* DEUX COLONNES ET PLUSIEURS LIGNES */
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 26px;
+
+    max-width: 1050px;
+
+    margin: auto;
+}
+
+/*8. STYLE DES CARTES */
+
+.carte {
+    background-color: #ffffff;
+    padding: 35px 32px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+    min-height: 320px;
+}
+
+.pediatrie {
+    border-top: 3px solid #219c96;
+}
+
+
+/*   9. PARTIE SUPERIEURE */
+
+.carte-haut {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.guillemet {
+    color: #8bcac5;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* 10. BADGE DES SPECIALITES */
+
+.badge {
+    background-color: #e0f4f2;
+    color: #269c96;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* 11. TEXTE DES TEMOIGNAGES */
+.message {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #5d626b;
+    min-height: 105px;
+}
+
+
+/*  12. SEPARATION */
+
+.separation {
+    height: 1px;
+    background-color: #eeeeee;
+    margin: 24px 0 20px;
+}
+
+
+/*  13. INFORMATIONS PATIENT */
+.patient {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* 14. AVATARS  */
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.avatar-1 {
+    background-color: #357e83;
+}
+
+.avatar-2 {
+    background-color: #b47e67;
+}
+
+.avatar-3 {
+    background-color: #a77c65;
+}
+
+.avatar-4 {
+    background-color: #334b60;
+}
+
+.avatar-5 {
+    background-color: #397b9b;
+}
+
+.avatar-6 {
+    background-color: #6d648f;
+}
+
+.avatar-7 {
+    background-color: #368b78;
+}
+
+.avatar-8 {
+    background-color: #bb806c;
+}
+
+.avatar-9 {
+    background-color: #527b9c;
+}
+
+.avatar-10 {
+    background-color: #398d91;
+}
+
+
+/*15. IDENTITE DU PATIENT  */
+
+.identite h3 {
+    font-size: 15px;
+    color: #26364d;
+    margin-bottom: 7px;
+}
+
+.identite span {
+    color: #249b96;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/*16. RESPONSIVE TELEPHONE  */
+
+@media screen and (max-width: 768px) {
+
+    .cartes {
+        grid-template-columns: 1fr;
+    }
+
+    .onglet-contenu {
+        padding: 0 5% 35px;
+    }
+
+    .carte {
+        padding: 28px 23px;
+    }
+
+    .titre-patients {
+        font-size: 27px;
+    }
+
+    .titre-section {
+        font-size: 19px;
+    }
+
+    .vea {
+        font-size: 36px;
+    }
+
+    .banniere {
+        height: 260px;
+    }
+
+}
+
+/* 17. PETITS ECRANS */
+
+@media screen and (max-width: 480px) {
+
+    .discipline {
+        padding: 12px 18px;
+    }
+
+    .logo-img {
+        height: 45px;
+    }
+
+    .btn-onglet {
+        padding: 11px 16px;
+        font-size: 12px;
+    }
+
+    .intro-patients {
+        margin-top: 40px;
+    }
+
+}
+
+
+footer{
+    
+    background-color: #000b17;
+    height: 50vh;
+    gap: 45px;
+    padding: px  0px ;
+}
+
+.footer-1{
+    height: 55vh;
+    padding: 50px 60px 35px 60px;
+    gap: 40px;
+    display: flex;
+    background-color: #000b17;
+}
+
+.parti-logo-footer img{
+    height: 65px;
+    width: 200px;
+
+}
+
+.partie-1-text{
+    font-size: 15px;
+    color: white;
+}
+
+.partie-2{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-2-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+footer a{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+}
+
+footer a:hover{
+    color: var(--bleu-vert-fonce);
+    font-weight: bold;
+}
+
+
+.partie-3{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-3-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-service{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.partie-4{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+    color: white;
+    gap: 15px;
+
+}
+
+.partie-4-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.adresse{
+    display: flex;
+}
+
+.fa-location-dot{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.num-telephone{
+    display: flex;
+}
+
+.fa-phone{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.adresse-email{
+    display: flex;
+}
+
+.fa-envelope{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.horaire-accueil{
+    display: flex;
+}
+
+.fa-clock{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.footer-2{
+   text-align: center;
+    height: 10vh;
+    background:#000b17;
+    padding-top: 20px;
+    border-top: #5fd6d0 solid 2px;
+}
+
+.footer-2-text{
+    
+    color: #5fd6d0;
+    
+}

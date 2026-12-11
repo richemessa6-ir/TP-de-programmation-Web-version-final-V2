@@ -1,0 +1,464 @@
+@font-face {
+    font-family: poppins;
+    src: url(/police/poppins);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+    text-decoration: none;
+}
+
+body{
+    background-color: var(--gris-bleute);
+    height: 280vh;
+}
+
+:root{
+    --bleu-fonce: #003E80;
+    --bleu-vert-fonce: #019B98;
+    --bleu-fonce-leger: #0158B4;
+    --bleu-nuit: #102B46;
+    --bleu-medical: #0D8D9C;
+    --beige-clair: #F5EFE5;
+    --dore: #C7A45B;
+    --gris-bleute: #D7DEEA;
+}
+
+/*DEBUT STYLE POUR LE HEADER*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 50px;
+    background-color:#FFFAFA ;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    box-shadow: 0px 3px 20px 5px #101742;
+}
+
+.parti-logo a img{
+    max-height: 45px;
+}
+
+nav a{
+    color: var(--bleu-fonce);
+    padding-right: 15px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: var(--bleu-vert-fonce);
+}
+
+.btn-urgence a{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: var(--bleu-fonce);
+    color: #FFFFFF;
+}
+
+.btn-urgence a:hover{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 3px 10px;
+    background-color: rgb(192, 17, 17);
+    color: #FFFFFF;
+    font-weight: bolder;
+}
+/*FIN STYLE POUR LE HEADER*/
+
+/*application de background et la definition de sa taille*/
+.section-principale{
+    padding: 20px 70px;
+    min-width: 100vh;
+    min-height: 50vh;
+    background: linear-gradient(180deg, #000000cc), url(/images/WhatsApp\ Image\ 2026-12-03\ at\ 14.19.59.jpeg);
+    margin-bottom: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.section-principale h1{
+    color: var(--bleu-vert-fonce);
+}
+.section-principale p{
+    padding-bottom: 10px;
+    color: #EEEEEE;
+    margin: 10px 0px;
+    max-width: 520px;
+}
+.btn-nous-contacter{
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 11px 12px 5px 10px;
+    background-color: var(--bleu-vert-fonce);
+    color: #FFFFFF;
+}
+
+
+
+.btn-nous-contacter:hover{
+    background-color: var(--bleu-fonce);
+    font-weight: bold;
+}
+
+
+.conteneur-carreaux{
+    padding: 20px 70px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border: 2px solid var(--bleu-fonce-leger);
+    border-radius: 20px;
+    background-color: var(--bleu-fonce-leger);
+    padding: 7px;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.5);
+}
+
+article div i {
+    color: var(--bleu-vert-fonce);
+    font-size: 25px;
+}
+.info a, .info h4{
+    font-size: 1rem;
+    color: #EEEEEE;
+}
+
+/*DEBUT CSS POUR LA LOCALISATION HOPITAL*/
+.localisation-hopital{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 70px;
+    gap: 40px;
+}
+
+.carte img{
+    max-height: 250px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.carte img:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.20);
+}
+.retrouvez-nous h2{
+    color: var(--bleu-medical);
+    padding-bottom: 10px;
+}
+ 
+.retrouvez-nous p i{
+    color: var(--bleu-medical);
+ }
+
+ .retrouvez-nous p .adresse-complete, .repere1, .moyens-transport{
+    font-weight: bold;
+ }
+ .retrouvez-nous .description-hopital span{
+    font-weight: bold;
+ }
+.retrouvez-nous p{
+    padding-bottom: 10px;
+}
+
+/* fin*/
+
+/*Parti interraction avec utilisateur*/
+.envoyez-nous-message h2{
+    color: var(--bleu-medical);
+    padding-bottom: 10px;
+}
+.envoi-message{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 70px;
+    gap: 10px;
+}
+
+.envoyez-nous-message{
+    flex: 1 1 380px;
+    max-width: 480px;
+}
+.envoyez-nous-message p{
+    max-width: 520px;
+}
+.envoi-message > form {
+    flex: 1 1 380px;
+    max-width: 550px;
+}
+
+.envoi-message form input,
+.envoi-message form select,
+.envoi-message form textarea{
+    width: 100%;
+    padding: 5px 10px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    border: 2px solid var(--bleu-nuit) ;
+    border-radius: 10px;
+
+}
+
+.envoi-message form label{
+    color: var(--bleu-medical);
+    font-weight: bold;
+}
+
+form{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 250px 250px;
+    border: 2px solid #FFFFFF;
+    gap: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+}
+
+form .votre-message{
+    grid-column: 1/3;
+}
+
+button{
+    grid-column: 1/3;
+    background-color: var(--bleu-medical);
+    border-radius: 10px;
+    padding: 5px 10px;
+    border: 2px solid var(--bleu-nuit);
+}
+
+/* fin parti interraction avec utilisateur*/
+
+.urgence{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 70px;
+    border: 2px solid var(--beige-clair);
+    padding: 20px 40px;
+    background-color: var(--beige-clair);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.urgence span .fa-heart-pulse{
+    font-size: 45px;
+    color: var(--bleu-medical);
+}
+
+.heart-pulse{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.heart-pulse i{
+    font-size: 40px;
+    color: var(--bleu-medical);
+}
+
+.heart-pulse .span1{
+    font-weight: bold;
+    color: var(--bleu-fonce-leger);
+}
+.heart-pulse .span2{
+    font-size: 0.8rem;
+}
+
+.telephone{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.telephone i{
+    font-size: 30px;
+    color: var(--bleu-medical);
+}
+
+.telephone .numero span{
+    font-weight: bold;
+    color: var(--bleu-fonce-leger);
+}
+
+.horloge{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.horloge i{
+    font-size: 30px;
+    color: var(--bleu-medical);
+}
+
+footer{
+    
+    background-color: #000b17;
+    height: 60vh;
+    gap: 45px;
+ 
+}
+
+.footer-1{
+    height: 70vh;
+    padding: 50px 60px 35px 60px;
+    gap: 40px;
+    display: flex;
+    background-color: #000b17;
+}
+
+.parti-logo-footer img{
+    height: 65px;
+    width: 200px;
+
+}
+
+.partie-1-text{
+    font-size: 15px;
+    color: white;
+}
+
+.partie-2{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-2-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+footer a{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+}
+
+footer a:hover{
+    color: var(--bleu-vert-fonce);
+    font-weight: bold;
+}
+
+
+.partie-3{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-3-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-service{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.partie-4{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+    color: white;
+    gap: 15px;
+
+}
+
+.partie-4-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.adresse{
+    display: flex;
+}
+
+.fa-location-dot{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.num-telephone{
+    display: flex;
+}
+
+.fa-phone{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.adresse-email{
+    display: flex;
+}
+
+.fa-envelope{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.horaire-accueil{
+    display: flex;
+}
+
+.fa-clock{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.footer-2{
+   text-align: center;
+    height: 10vh;
+    background:#000b17;
+    padding-top: 20px;
+    border-top: #5fd6d0 solid 2px;
+}
+
+.footer-2-text{
+    
+    color: #5fd6d0;
+    
+}

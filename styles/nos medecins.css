@@ -1,0 +1,336 @@
+@font-face {
+    font-family: poppins;
+    src: url(/police/poppins);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+    text-decoration: none;
+}
+
+:root{
+    --bleu-fonce: #003E80;
+    --bleu-vert-fonce: #019B98;
+    --bleu-fonce-leger: #0158B4;
+    --bleu-nuit: #102B46;
+    --bleu-medical: #0D8D9C;
+    --beige-clair: #F5EFE5;
+    --dore: #C7A45B;
+    --gris-bleute: #D7DEEA;
+    --fondSecond: #F4EFEA;
+}
+
+/*DEBUT STYLE POUR LE HEADER*/
+header{
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 50px;
+    background-color:#FFFAFA ;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    box-shadow: 0px 3px 20px 5px #101742;
+}
+
+body{
+    height: 630vh;
+}
+
+.parti-logo a img{
+    max-height: 45px;
+}
+
+nav a{
+    color: var(--bleu-fonce);
+    padding-right: 15px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: var(--bleu-vert-fonce);
+}
+
+.btn-urgence a{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: var(--bleu-fonce);
+    color: #FFFFFF;
+}
+
+.btn-urgence a:hover{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 3px 10px;
+    background-color: rgb(192, 17, 17);
+    color: #FFFFFF;
+    font-weight: bolder;
+}
+/*FIN STYLE POUR LE HEADER*/
+
+/*coloration des icones*/
+.fa-solid{
+    color: var(--bleu-vert-fonce);
+}
+/* fin coloration des icones*/
+
+/*background image pour la representation de nos services*/
+.background{
+    background: linear-gradient(90deg, #000000d9, #aeaaaa00), url(/images/equipe.jpeg);
+    min-width: 100vh;
+    min-height: 50vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.background h1{
+    padding: 20px 0px 0px 70px;
+    
+    font-size: 50px;
+    color: #5fd6d0;
+    letter-spacing: 1px;
+}
+
+.background h4{
+    padding: 10px 0px 0px 70px;
+    color: var(--bleu-fonce);
+}
+
+.background p{
+    max-width: 530px;
+    padding: 15px 0px 30px 70px;
+    color: var(--beige-clair);
+}
+
+.background a{
+    margin-left: 70px;
+    border-radius: 20px;
+    border: 2px solid var(--bleu-nuit);
+    padding: 5px 10px ;
+    background-color: var(--bleu-fonce);
+    color: #FFFFFF;
+    margin-left: 70px;
+    
+}
+
+.background a:hover{
+    background-color: var(--bleu-medical);
+}
+/* fin de background image pour la representation de nos services*/
+
+/*disposition des cartes des medecins avec la propriété grid*/
+
+.grille-medecins{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+    gap: 50px;
+    margin: 20px 70px;
+}
+
+.conteneur-medecins{
+    margin: 50px 70px;
+}
+
+.conteneur-medecins .description-medecin h2{
+    text-align: center;
+    color: var(--bleu-medical);
+}
+
+.conteneur-medecins .description-medecin p{
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+article{
+    width: 20vw;
+    height: 63vh;
+    padding: 8px;
+    background-color: var(--fondSecond);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+.photo-dr img{
+    max-height: 220px;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.info h4{
+    color: var(--bleu-medical);
+}
+
+.info p{
+    font-size: 0.8rem;
+}
+
+.info .specialite{
+    color: var(--bleu-fonce-leger);
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+footer{
+    
+    background-color: #000b17;
+    height: 50vh;
+    gap: 45px;
+    padding: px  0px ;
+}
+
+.footer-1{
+    height: 70vh;
+    padding: 50px 60px 35px 60px;
+    gap: 40px;
+    display: flex;
+    background-color: #000b17;
+}
+
+.parti-logo-footer img{
+    height: 65px;
+    width: 200px;
+
+}
+
+.partie-1-text{
+    font-size: 15px;
+    color: white;
+}
+
+.partie-2{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-2-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+footer a{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+}
+
+footer a:hover{
+    color: var(--bleu-vert-fonce);
+    font-weight: bold;
+}
+
+
+.partie-3{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-3-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-service{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.partie-4{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+    color: white;
+    gap: 15px;
+
+}
+
+.partie-4-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.adresse{
+    display: flex;
+}
+
+.fa-location-dot{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.num-telephone{
+    display: flex;
+}
+
+.fa-phone{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.adresse-email{
+    display: flex;
+}
+
+.fa-envelope{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.horaire-accueil{
+    display: flex;
+}
+
+.fa-clock{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.footer-2{
+   text-align: center;
+    height: 10vh;
+    background:#000b17;
+    padding-top: 20px;
+    border-top: #5fd6d0 solid 2px;
+}
+
+.footer-2-text{
+    
+    color: #5fd6d0;
+    
+}

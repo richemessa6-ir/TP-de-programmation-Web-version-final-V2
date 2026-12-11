@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-ELITE Médical Center</title>
+</head>
+<link rel="stylesheet" href="/styles/contact.css">
+<link rel="stylesheet" href="/css/all.min.css">
+<body>
+    <!--code parti header pour la barre de navigation-->
+    <header>
+        <div class="parti-logo">
+            <a href="accueil.html">
+                <img src="/images/logo.png" alt="Ceci est le logo de notre hopital">
+            </a>
+        </div>
+        <nav>
+            <a href="accueil.html">Accueil</a>
+            <a href="nos services.html" >Nos services</a>
+            <a href="nos medecins.html" >Nos médecins</a>
+            <a href="/pages/apropos.html" >À propos</a>
+            
+            <a href="/pages/temoignage.html" > Témoignages</a>
+            <a href="contact.html" >Contactez-nous</a>
+        </nav>
+        <div class="btn-urgence">
+            <a href="tel:+243802914446">URGENCE</a>
+        </div>
+    </header>
+    <!-- fin code parti header pour la barre de navigation-->
+
+    <main>
+        <!--premiere section avec le background d'image-->
+        <section class="section-principale">
+            <h1>Contactez</h1>
+            <h1>ELITE Médical Center</h1>
+            <p>Notre équipe est à votre écoute pour répondre à vos questions, vous orienter vers nos services et vous accompagner dans vos démarches. N'hésitez pas à nous contacter, nous serons heureux de vous aider.</p>
+            <a href="tel:+243802914446" class="btn-nous-contacter"><i class="fa-solid fa-phone"></i> Contacter nous</a>
+        </section>
+        <!-- fin premiere section avec le background d'image-->
+
+        <!--Apparition des 4 carreaux -->
+        <section class="conteneur-carreaux">
+            <article class="adresse">
+                <div class="icone-localisation">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="info">
+                    <h4>Notre adresse</h4>
+                    <p>ELITE Médical Center, kinshasa, RDC</p>
+                </div>
+            </article>
+
+            <article class="num-telephone">
+                <div class="icone-telephone">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="info">
+                    <h4>Téléphone</h4>
+                    <a href="tel:+243802914446" class="lien-num">
+                        <p>+243 802 914 446</p>
+                    </a>
+                    <p>Accueil et renseignements</p>
+                </div>
+            </article>
+
+            <article class="adresse-email">
+                <div class="icone-adresse-email">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="info">
+                    <h4>Adresse e-mail</h4>
+                    <a href="mailto:elitemedicalcenter@gmail.com">
+                        <p>elitemedicalcenter@gmail.com</p>
+                    </a>
+                </div>
+            </article>
+
+            <article class="horaire-accueil">
+                <div class="icone-horaire">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="info">
+                    <h4>Horaires d'accueil</h4>
+                    <p>Lundi - Samedi :</p>
+                    <p>08h00 - 18h00</p>
+                </div>
+            </article>
+        </section>
+        <!-- deuxieme section pour inserer la carte de la localisation et aussi l'adresse complète -->
+        <section class="localisation-hopital">
+            <div class="carte">
+                <img src="/images/carte.jpeg" alt="">
+            </div>
+            <div class="retrouvez-nous">
+                <h2>Retrouvez-nous facilement</h2>
+                <p class="description-hopital"><span>ELITE Médical Center</span> vous accueille dans un environnement conçu pour faciliter l'accès aux soins.</p>
+                <p class="adresse">
+                    <i class="fa-solid fa-house"></i> 
+                    <span class="adresse-complete">Adresse complète: </span>
+                    <span class="adresse-complete1">ELITE Médical Center, commune de Limete, Kinshasa</span>
+                </p>
+                <p class="repere">
+                    <i class="fa-solid fa-car"></i>
+                    <span class="repere1">Repère :</span>
+                    <span class="repere2">près du grand boulevard</span>
+                </p>
+                <p class="transport">
+                    <i class="fa-solid fa-bus"></i>
+                    <span class="moyens-transport">Moyens de transport :</span>
+                    <span class="moyens-transport1"> bus, taxi, moto</span>
+                </p>
+            </div>
+        </section>
+        <!-- fin de la deuxieme section pour inserer la carte de la localisation et aussi l'adresse complète -->
+       
+        <!-- Ssection formualaire pour l'interraction -->
+        <section class="envoi-message">
+            <div class="envoyez-nous-message">
+                <h2>Envoyez nous un message</h2>
+                <p>Une question, une demande d'information ou besoin d'une orientation? Remplissez le formulaire à droite. Notre équipe prendra connaissance de votre message et vous répondra dans les meilleurs délais.</p>
+            </div>
+            
+            <form action="#">
+                <div class="nom">
+                    <label for="nom">Nom complet</label> <br>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>    
+                </div>
+                <div class="adresse-mail">
+                    <label for="email">Adresse e-mail</label> <br>
+                    <input type="email" name="email" id="email" placeholder="Votre@gamil.com" required>
+                </div>
+                <div class="numero-telephone">
+                    <label for="telephone">Numéro de téléphone</label> <br>
+                    <input type="tel" name="telephone" id="telephone" placeholder="+243...">
+                </div>
+                <div class="sujet">
+                    <label for="sujet">Sujet</label> <br>
+                    <select name="sujet" id="sujet">
+                        <option value=" disabled selected">Choisir un sujet</option>
+                        <option value="consultation">Consultation</option>
+                        <option value="prise-rendez-vous">Prise de rendez-vous</option>
+                        <option value="cardiologie">Cardiologie</option>
+                        <option value="maternite">Maternité</option>
+                        <option value="chirurgie">Chirurgie</option>
+                        <option value="gynecologie">Gynécologie</option>
+                        <option value="pediatrie">Pédiatrie</option>
+                        <option value="laboratoire">laboratoire</option>
+                        <option value="neurologie">Neurologie</option>
+                        <option value="medecine-dentaire">Médecine dentaire</option>
+                        <option value="radiologie">Radiologie</option>
+                        <option value="ophtalmologie">Ophtalmologie</option>
+                    </select>
+                </div>
+                <div class="votre-message">
+                    <label for="message">Votre message</label> <br>
+                    <textarea name="message" id="message"></textarea>
+                </div>
+        
+                <button><i class="fa-solid fa-paper-plane"></i> Envoyer le message</button>
+            </form>
+        </section>
+        <!-- fin section formualaire pour l'interraction -->
+        <section class="urgence">
+            <div class="heart-pulse">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <p> <span class="span1">Besoin d'une assistance médicale urgente?</span> <br>
+                    <span class="span2">Notre service d'urgences est disponible pour vous aider à tout moment</span>
+                </p>
+            </div>
+
+            <div class="telephone">
+                <i class="fa-solid fa-phone"></i>
+                <p class="numero">
+                    <span>Appelez maintenant</span> <br> +243 970 000 000
+                </p>
+            </div>
+
+            <div class="horloge"> 
+                <i class="fa-solid fa-clock"></i>
+                <p>24h/24 et 7j/7</p>
+            </div>
+        </section>
+
+   
+    </main>
+        
+    <footer>
+        <section class="footer-1">
+            <div class="partie-1">
+            <div class="parti-logo-footer">
+                <a href="accueil.html">
+                    <img src="/images/logo.png" alt="Ceci est le logo de notre hopital">
+                </a>
+            </div>
+            <span class="partie-1-text">Votre santé, notre priorité.</span>
+            <div class="icon-footer">
+                <a class="facebook" href=""></a>
+                <a class="youtube" href=""></a>
+                <a class="X" href=""></a>
+               
+            </div>
+        </div>
+        <div class="partie-2">
+            <span class="partie-2-text">Ménu</span>
+            <div class="lien-menu">
+                <a href="accueil.html">Accueil</a>
+                <a href="nos services.html" >Nos services</a>
+                <a href="nos medecins.html" >Nos médecins</a>
+                <a href="apropos.html" >À propos</a>
+                <a href="actualités.html" >Actualités</a>
+                <a href="temoignages.html" > Témoignages</a>
+                <a href="contact.html" >Contact</a>
+                
+            </div>
+
+        </div>
+        <div class="partie-3">
+            <span class="partie-3-text">Nos services</span>
+            <div class="lien-service">
+                <a href="/pages/nos services.html">Cardiologie</a>
+                <a href="/pages/nos services.html">Chirugie</a>
+                <a href="/pages/nos services.html">Medecine dentaire</a>
+                <a href="/pages/nos services.html">Gynécologie</a>
+                <a href="/pages/nos services.html">Neurologie</a>
+                <a href="/pages/nos services.html">Pediatrie</a>
+                <a href="/pages/nos services.html">Ophtalmologie</a>
+                <a href="/pages/nos services.html">Radiologie</a>
+                <a href="/pages/nos services.html">Maternité</a>
+              
+            </div>
+        </div>
+        <div class="partie-4">
+            <span class="partie-4-text">Contact</span>
+            <div class="adresse">
+                <div class="icone-localisation">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="info">
+                    <h4>Notre adresse</h4>
+                    <p>ELITE Médical Center, kinshasa, RDC</p>
+                </div>
+            </div>
+
+            <div class="num-telephone">
+                <div class="icone-telephone">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="info">
+                    
+                    <a href="tel:+243802914446" class="lien-num">
+                        <h4>Téléphone</h4>
+                        <p>+243 802 914 446</p>
+                    </a>
+                    
+                </div>
+            </div>
+
+            <div class="adresse-email">
+                <div class="icone-adresse-email">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="info">
+                    
+                    <a href="mailto:elitemedicalcenter@gmail.com">
+                        <h4>Adresse e-mail</h4>
+                        <p>elitemedicalcenter@gmail.com</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="horaire-accueil">
+                <div class="icone-horaire">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="info">
+                    <h4>Horaires d'accueil</h4>
+                    <p>Lundi au Samedi :</p>
+                    <p>De 08h00 à 18h00</p>
+                </div>
+            </div>
+        
+        </div>
+        </section>
+
+        <section class="footer-2">
+            <span class="footer-2-text">
+                &copy; 2026 ÉLITE Médical Center — Tous droits réservés.
+            </span>
+        </section>
+        
+    </footer>
+
+</body>
+</html>

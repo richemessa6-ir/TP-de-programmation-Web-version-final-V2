@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Témoignages - ELITE Médical Center</title>
+    <link rel="stylesheet" href="/css/all.min.css">
+    <link rel="stylesheet" href="/styles/temoignage.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="parti-logo">
+            <a href="accueil.html">
+                <img src="/images/logo.png" alt="Ceci est le logo de notre hopital">
+            </a>
+        </div>
+        <nav>
+            <a href="accueil.html">Accueil</a>
+            <a href="nos services.html" >Nos services</a>
+            <a href="nos medecins.html" >Nos médecins</a>
+            <a href="/pages/apropos.html" >À propos</a>
+            
+            <a href="/pages/temoignage.html" > Témoignages</a>
+            <a href="contact.html" >Contactez-nous</a>
+        </nav>
+        <div class="btn-urgence">
+            <a href="tel:+243802914446">URGENCE</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BANNIERE -->
+        <section class="banniere">
+            <h1 class="vea">Témoignages</h1>
+            <span class="banniere-text">Des vies confiées, des vies changées. <br>La confiance se mesure à ceux qui reviennent.</span>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="intro-patients">
+            <span class="sous-titre-patients">TÉMOIGNAGES</span>
+
+            <h2 class="titre-patients">
+                Ce que disent nos patients
+            </h2>
+
+            <p class="texte-patients">
+                Découvrez les retours d'expérience de nos patients
+                à travers nos 7 spécialités médicales ainsi que
+                nos autres services hospitaliers.
+            </p>
+        </section>
+
+        <!-- BOUTONS -->
+        <div class="onglets-container">
+
+            <button type="button"
+                class="btn-onglet actif"
+                id="btn-specialites"
+                onclick="afficherOnglet('specialites')">
+                Spécialités médicales (7)
+            </button>
+
+            <button type="button"
+                class="btn-onglet"
+                id="btn-autres"
+                onclick="afficherOnglet('autres')">
+                Autres services (3)
+            </button>
+
+        </div>
+
+       <!--LES 7 SPECIALITES MEDICALES  -->
+
+        <section id="onglet-specialites" class="onglet-contenu actif">
+
+            <h2 class="titre-section">
+                Témoignages des 7 spécialités médicales
+            </h2>
+
+            <div class="cartes">
+
+                <!-- 1. OPHTALMOLOGIE -->
+
+                <div class="carte">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Ophtalmologie</span>
+                    </div>
+
+                    <p class="message">
+                        « Grâce à l'examen précis réalisé au service
+                        d'ophtalmologie d'ÉLITE Médical Center, mes
+                        troubles de la vision ont été corrigés
+                        rapidement. L'ophtalmologue a été attentif
+                        et pédagogue. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-1">EK</div>
+                        <div class="identite">
+                            <h3>Emmanuel Kabasele</h3>
+                            <span>Ophtalmologie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 2. PEDIATRIE  -->
+
+                <div class="carte pediatrie">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Pédiatrie</span>
+                    </div>
+
+                    <p class="message">
+                        « Le service de pédiatrie est exceptionnel
+                        avec les enfants. Le pédiatre a su mettre
+                        mon fils en confiance immédiatement et
+                        nous a donné des conseils très clairs
+                        pour son rétablissement. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-2">SM</div>
+                        <div class="identite">
+                            <h3>Sarah Mbuyi</h3>
+                            <span>Pédiatrie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 3. GYNECOLOGIE -->
+
+                <div class="carte">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Gynécologie</span>
+                    </div>
+
+                    <p class="message">
+                        « Un suivi gynécologique très professionnel,
+                        respectueux et rassurant. Les médecins
+                        prennent le temps d'écouter chaque
+                        préoccupation et offrent un accompagnement
+                        médical de grande qualité. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-3">CN</div>
+                        <div class="identite">
+                            <h3>Clarisse Nzuzi</h3>
+                            <span>Gynécologie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 4. MEDECINE DENTAIRE -->
+                <div class="carte pediatrie">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Médecine dentaire</span>
+                    </div>
+
+                    <p class="message">
+                        « Soins dentaires réalisés sans douleur
+                        dans un cabinet moderne et parfaitement
+                        stérilisé. J'avais longtemps appréhendé
+                        le dentiste, mais l'équipe d'ÉLITE Médical
+                        Center m'a totalement rassuré. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-4">DT</div>
+                        <div class="identite">
+                            <h3>David Tshibangu</h3>
+                            <span>Médecine dentaire</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 5. NEUROLOGIE -->
+                <div class="carte">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Neurologie</span>
+                    </div>
+
+                    <p class="message">
+                        « J'ai bénéficié d'une excellente prise
+                        en charge au service de neurologie.
+                        Le médecin a pris le temps de m'écouter,
+                        de réaliser les examens nécessaires
+                        et de m'expliquer clairement mon traitement. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-5">PM</div>
+                        <div class="identite">
+                            <h3>Patrick Mbuyamba</h3>
+                            <span>Neurologie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 6. CHIRURGIE -->
+                <div class="carte pediatrie">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Chirurgie</span>
+                    </div>
+
+                    <p class="message">
+                        « J'ai été accompagné avec beaucoup de
+                        professionnalisme avant et après mon
+                        intervention. Toute l'équipe chirurgicale
+                        s'est montrée rassurante, attentive
+                        et disponible. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-6">JM</div>
+                        <div class="identite">
+                            <h3>Jean Mukendi</h3>
+                            <span>Chirurgie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 7. CARDIOLOGIE -->
+                <div class="carte">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Cardiologie</span>
+                    </div>
+
+                    <p class="message">
+                        « Le service de cardiologie m'a offert
+                        une prise en charge attentive et
+                        professionnelle. Les examens ont été
+                        réalisés avec sérieux et le cardiologue
+                        m'a donné des explications claires. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-7">AN</div>
+                        <div class="identite">
+                            <h3>Alain Nsimba</h3>
+                            <span>Cardiologie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+       <!-- LES 3 AUTRES SERVICES -->
+
+        <section id="onglet-autres" class="onglet-contenu">
+
+            <h2 class="titre-section">
+                Témoignages des 3 autres services
+            </h2>
+
+            <div class="cartes">
+
+                <!-- 1. MATERNITE -->
+                <div class="carte">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Maternité</span>
+                    </div>
+
+                    <p class="message">
+                        « J'ai vécu une expérience très rassurante
+                        à la maternité d'ÉLITE Médical Center.
+                        Le personnel soignant a été attentionné
+                        tout au long de mon séjour et m'a
+                        accompagnée avec beaucoup de douceur. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-8">GM</div>
+                        <div class="identite">
+                            <h3>Grâce Mbuyi</h3>
+                            <span>Maternité</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 2. LABORATOIRE -->
+                <div class="carte pediatrie">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Laboratoire</span>
+                    </div>
+
+                    <p class="message">
+                        « J'ai particulièrement apprécié l'accueil
+                        au laboratoire. Les prélèvements ont été
+                        effectués avec soin et les explications
+                        du personnel étaient très claires.
+                        Un service organisé et professionnel. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-9">BK</div>
+                        <div class="identite">
+                            <h3>Benjamin Kabeya</h3>
+                            <span>Laboratoire</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 3. RADIOLOGIE -->
+                <div class="carte">
+
+                    <div class="carte-haut">
+                        <span class="guillemet">99</span>
+                        <span class="badge">Radiologie</span>
+                    </div>
+
+                    <p class="message">
+                        « Le service de radiologie m'a offert
+                        une très bonne expérience. L'équipe
+                        a été accueillante, les explications
+                        étaient précises et l'examen s'est
+                        déroulé dans de bonnes conditions. »
+                    </p>
+
+                    <div class="separation"></div>
+
+                    <div class="patient">
+                        <div class="avatar avatar-10">LN</div>
+                        <div class="identite">
+                            <h3>Linda Nsimba</h3>
+                            <span>Radiologie</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function afficherOnglet(type) {
+
+            const ongletSpec =
+                document.getElementById("onglet-specialites");
+
+            const ongletAutres =
+                document.getElementById("onglet-autres");
+
+            const btnSpec =
+                document.getElementById("btn-specialites");
+
+            const btnAutres =
+                document.getElementById("btn-autres");
+
+
+            if (type === "specialites") {
+
+                ongletSpec.classList.add("actif");
+                ongletAutres.classList.remove("actif");
+
+                btnSpec.classList.add("actif");
+                btnAutres.classList.remove("actif");
+
+            } else {
+
+                ongletAutres.classList.add("actif");
+                ongletSpec.classList.remove("actif");
+
+                btnAutres.classList.add("actif");
+                btnSpec.classList.remove("actif");
+
+            }
+
+        }
+
+    </script>
+
+    <footer>
+        <section class="footer-1">
+            <div class="partie-1">
+            <div class="parti-logo-footer">
+                <a href="accueil.html">
+                    <img src="/images/logo.png" alt="Ceci est le logo de notre hopital">
+                </a>
+            </div>
+            <span class="partie-1-text">Votre santé, notre priorité.</span>
+            <div class="icon-footer">
+                <a class="facebook" href=""></a>
+                <a class="youtube" href=""></a>
+                <a class="X" href=""></a>
+               
+            </div>
+        </div>
+        <div class="partie-2">
+            <span class="partie-2-text">Ménu</span>
+            <div class="lien-menu">
+                <a href="accueil.html">Accueil</a>
+                <a href="nos services.html" >Nos services</a>
+                <a href="nos medecins.html" >Nos médecins</a>
+                <a href="apropos.html" >À propos</a>
+                <a href="actualités.html" >Actualités</a>
+                <a href="temoignages.html" > Témoignages</a>
+                <a href="contact.html" >Contact</a>
+                
+            </div>
+
+        </div>
+        <div class="partie-3">
+            <span class="partie-3-text">Nos services</span>
+            <div class="lien-service">
+                <a href="/pages/nos services.html">Cardiologie</a>
+                <a href="/pages/nos services.html">Chirugie</a>
+                <a href="/pages/nos services.html">Medecine dentaire</a>
+                <a href="/pages/nos services.html">Gynécologie</a>
+                <a href="/pages/nos services.html">Neurologie</a>
+                <a href="/pages/nos services.html">Pediatrie</a>
+                <a href="/pages/nos services.html">Ophtalmologie</a>
+                <a href="/pages/nos services.html">Radiologie</a>
+                <a href="/pages/nos services.html">Maternité</a>
+              
+            </div>
+        </div>
+        <div class="partie-4">
+            <span class="partie-4-text">Contact</span>
+            <div class="adresse">
+                <div class="icone-localisation">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="info">
+                    <h4>Notre adresse</h4>
+                    <p>ELITE Médical Center, kinshasa, RDC</p>
+                </div>
+            </div>
+
+            <div class="num-telephone">
+                <div class="icone-telephone">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="info">
+                    
+                    <a href="tel:+243802914446" class="lien-num">
+                        <h4>Téléphone</h4>
+                        <p>+243 802 914 446</p>
+                    </a>
+                    
+                </div>
+            </div>
+
+            <div class="adresse-email">
+                <div class="icone-adresse-email">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="info">
+                    
+                    <a href="mailto:elitemedicalcenter@gmail.com">
+                        <h4>Adresse e-mail</h4>
+                        <p>elitemedicalcenter@gmail.com</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="horaire-accueil">
+                <div class="icone-horaire">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="info">
+                    <h4>Horaires d'accueil</h4>
+                    <p>Lundi au Samedi :</p>
+                    <p>De 08h00 à 18h00</p>
+                </div>
+            </div>
+        
+        </div>
+        </section>
+
+        <section class="footer-2">
+            <span class="footer-2-text">
+                &copy; 2026 ÉLITE Médical Center — Tous droits réservés.
+            </span>
+        </section>
+        
+    </footer>
+
+
+</body>
+</html>
+

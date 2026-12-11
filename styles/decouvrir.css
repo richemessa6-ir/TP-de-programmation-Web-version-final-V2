@@ -1,0 +1,323 @@
+@font-face {
+    font-family: ubuntu;
+    src: url(/police/Ubuntu-Light.ttf);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: ubuntu;
+    text-decoration: none;
+    overflow-y: none;
+}
+
+:root{
+    --bleu-fonce: #003E80;
+    --bleu-vert-fonce: #019B98;
+    --bleu-fonce-leger: #0158B4;
+     --bleu-nuit: #102B46;
+    --bleu-medical: #0D8D9C;
+    --beige-clair: #F5EFE5;
+    --dore: #C7A45B;
+    --gris-bleute: #D7DEEA;
+}
+body{
+    background-color: var(--gris-bleute);
+}
+
+
+/*DEBUT STYLE POUR LE HEADER*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 50px;
+    background-color: #EEEEEE;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    box-shadow: 0px 3px 20px 5px ;
+}
+
+.parti-logo a img{
+    max-height: 45px;
+}
+
+nav a{
+    color: var(--bleu-fonce);
+    padding-right: 15px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: var(--bleu-vert-fonce);
+}
+
+.btn-urgence a{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: var(--bleu-fonce);
+    color: #FFFFFF;
+}
+
+.btn-urgence a:hover{
+    border: 2px solid var(--bleu-nuit);
+    border-radius: 20px;
+    padding: 3px 10px;
+    background-color: rgb(192, 17, 17);
+    color: #FFFFFF;
+    font-weight: bolder;
+}
+/*FIN STYLE POUR LE HEADER*/
+    
+.conteneur-section1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 100vh;
+    min-height: 40vh;
+    background: linear-gradient(180deg, #000000cc), url(/images/WhatsApp\ Image\ 2026-12-03\ at\ 14.19.59.jpeg);
+    margin-bottom: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+
+h1{
+    color: var(--bleu-vert-fonce);
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.section1 h3{
+    color: var(--bleu-fonce);
+    margin-bottom: 10px;
+}
+
+.section1 p{
+    color: #EEEEEE;
+}
+
+.infrastructures{
+   text-align: center;
+   padding: 30px 0px;
+   color: var(--bleu-vert-fonce); 
+}
+.accueil-service, .service-urgences, .salle-consultation, .bloc-operatoire, .laboratoire-medical,
+.chambre-hospitalisation{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 90px;
+    gap: 100px;
+    
+}
+
+
+.accueil-info h3, .urgence-info h3, .consultation-info h3, .operatoire-info h3, .laboratoire-info h3,
+.chambre-info h3{
+    color: #003E80;
+    padding-bottom: 20px;
+}
+
+.img-accueil img, .urgence-img img, .img-consultation img, .operatoire-img img, .img-laboratoire img,
+.chambre-img img{
+    max-height: 240px;
+    min-width: 50%;
+    border-radius: 20px;
+}
+/*STYLE POUR LA PARTIE NOS EQUIPEMENTS*/
+.nos-equipements{
+   text-align: center;
+   padding: 30px 0px;
+   color: var(--bleu-vert-fonce);
+}
+.equipements-medicaux{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width:50%;
+    box-sizing: border-box;
+    object-fit: cover;
+}
+.echographie img, .radiologie img, .electrocardiogramme img, .analyse-medical img{
+    border-radius: 20px;
+    padding-bottom: 20px;
+    max-height: 240px;
+    object-fit: cover;
+}
+.echographie, .radiologie,  .electrocardiogramme, .analyse-medical{
+    padding: 20px 90px;
+} 
+
+.info h3{
+    padding-bottom: 10px;
+    color: var(--bleu-fonce);
+}
+
+footer{
+    
+    background-color: #000b17;
+    height: 50vh;
+    gap: 45px;
+    padding: px  0px ;
+}
+
+.footer-1{
+    height: 55vh;
+    padding: 50px 60px 35px 60px;
+    gap: 40px;
+    display: flex;
+    background-color: #000b17;
+}
+
+.parti-logo-footer img{
+    height: 65px;
+    width: 200px;
+
+}
+
+.partie-1-text{
+    font-size: 15px;
+    color: white;
+}
+
+.partie-2{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-2-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+footer a{
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+}
+
+footer a:hover{
+    color: var(--bleu-vert-fonce);
+    font-weight: bold;
+}
+
+
+.partie-3{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+
+}
+
+.partie-3-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.lien-service{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.partie-4{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    border-left: #5fd6d0 solid 2px;
+    padding: 0px 0px 0px 50px;
+    color: white;
+    gap: 15px;
+
+}
+
+.partie-4-text{
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.adresse{
+    display: flex;
+}
+
+.fa-location-dot{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.num-telephone{
+    display: flex;
+}
+
+.fa-phone{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.adresse-email{
+    display: flex;
+}
+
+.fa-envelope{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.horaire-accueil{
+    display: flex;
+}
+
+.fa-clock{
+    font-size: 25px;
+    text-align: justify;
+}
+
+.footer-2{
+   text-align: center;
+    height: 10vh;
+    background:#000b17;
+    padding-top: 20px;
+    border-top: #5fd6d0 solid 2px;
+}
+
+.footer-2-text{
+    
+    color: #5fd6d0;
+    
+}
+
+
+

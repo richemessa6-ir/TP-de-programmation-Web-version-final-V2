@@ -1,0 +1,49 @@
+@font-face {
+    font-family: poppins;
+    src: url(/police/poppins);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+    text-decoration: none;
+}
+
+:root{
+    --bleu-fonce: #003E80;
+    --bleu-vert-fonce: #019B98;
+    --bleu-fonce-leger: #0158B4;
+}
+
+/*DEBUT STYLE POUR LE HEADER*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 50px;
+    background-color: #EEEEEE;
+}
+
+.parti-logo a img{
+    max-height: 45px;
+}
+
+nav a{
+    color: var(--bleu-fonce);
+    padding-right: 15px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: var(--bleu-vert-fonce);
+}
+
+.btn-rendez-vous a{
+    border: 2px solid var(--bleu-fonce);
+    border-radius: 20px;
+    padding: 3px 10px;
+    background-color: var(--bleu-vert-fonce);
+    color: #FFFFFF;
+}
